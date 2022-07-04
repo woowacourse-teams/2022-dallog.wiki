@@ -1,5 +1,6 @@
 # [Home](https://github.com/woowacourse-teams/2022-dallog/wiki)
  * [알록달록🌈 팀원 소개](https://github.com/woowacourse-teams/2022-dallog/wiki#%EC%95%8C%EB%A1%9D%EB%8B%AC%EB%A1%9D-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
+ * [알록달록🌈한 공간](https://www.notion.so/devhudi/d21fcfc6b8a349e1b9012500db88d664)
 
 # [기술 스택](https://github.com/woowacourse-teams/2022-dallog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
  * [백엔드](https://github.com/woowacourse-teams/2022-dallog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EB%B0%B1%EC%97%94%EB%93%9C)
