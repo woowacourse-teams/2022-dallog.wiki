@@ -13,9 +13,9 @@
  * [달록 스프린트 가이드](https://github.com/woowacourse-teams/2022-dallog/wiki/%EB%8B%AC%EB%A1%9D-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B0%80%EC%9D%B4%EB%93%9C)
 
 # [팀 컨벤션](https://github.com/woowacourse-teams/2022-dallog/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98)
- * [Issue 작성 가이드](https://github.com/woowacourse-teams/2022-dallog/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
- * [PR 작성 가이드](https://github.com/woowacourse-teams/2022-dallog/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#pr-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
- * [브랜치 전략](https://github.com/woowacourse-teams/2022-dallog/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98#%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5)
+ * [Issue 작성 가이드](https://github.com/woowacourse-teams/2022-dallog/wiki/Issue-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+ * [PR 작성 가이드](https://github.com/woowacourse-teams/2022-dallog/wiki/PR-%EC%9E%91%EC%84%B1-%EA%B0%80%EC%9D%B4%EB%93%9C)
+ * [달록팀의 git 브랜치 전략을 소개합니다.](https://dallog.github.io/git-branch-strategy/)
 
 # [스프린트 기록](https://github.com/woowacourse-teams/2022-dallog/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B8%B0%EB%A1%9D)
  * [스프린트 1](https://github.com/woowacourse-teams/2022-dallog/wiki/%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-1)
