@@ -11,6 +11,14 @@
 ### 기능
 
 ```markdown
+---
+name: Feature Template
+about: 구현할 기능을 이슈에 등록한다.
+title: '이슈의 제목을 입력해주세요!'
+labels: ''
+assignees: ''
+---
+
 ## 🤷 구현할 기능
 
 ## 🔨 상세 작업 내용
@@ -27,6 +35,14 @@
 ### 버그
 
 ```markdown
+---
+name: Bug Template
+about: 버그를 이슈에 등록한다.
+title: '이슈의 제목을 입력해주세요!'
+labels: ''
+assignees: ''
+---
+
 ## 🤷 버그 내용
 
 ## ⚠ 버그 재현 방법
