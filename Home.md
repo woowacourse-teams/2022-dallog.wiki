@@ -1,4 +1,4 @@
-![달록](https://user-images.githubusercontent.com/59357153/177582642-37c3acbb-0b0d-4f43-9838-c19b67228a23.png)
+![달록](https://user-images.githubusercontent.com/59357153/180715371-1df1c30d-9366-423d-b89d-9fcc93b4df1a.png)
 
 ## 알록달록🌈 팀원 소개
 
