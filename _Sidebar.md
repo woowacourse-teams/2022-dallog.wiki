@@ -2,10 +2,7 @@
  * [알록달록🌈 팀원 소개](https://github.com/woowacourse-teams/2022-dallog/wiki#%EC%95%8C%EB%A1%9D%EB%8B%AC%EB%A1%9D-%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C)
  * [알록달록🌈한 기술 블로그](https://dallog.github.io)
  * [데모데이 - 달록](https://sites.google.com/woowahan.com/woowacourse-demo-4th/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8/%EB%8B%AC%EB%A1%9D)
-
-# [기술 스택](https://github.com/woowacourse-teams/2022-dallog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
- * [백엔드](https://github.com/woowacourse-teams/2022-dallog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EB%B0%B1%EC%97%94%EB%93%9C)
- * [프론트엔드](https://github.com/woowacourse-teams/2022-dallog/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D#%EB%B0%B1%EC%97%94%EB%93%9C)
+ * [달록 기술 소개](https://github.com/woowacourse-teams/2022-dallog/wiki/%EB%8B%AC%EB%A1%9D-%EA%B8%B0%EC%88%A0-%EC%86%8C%EA%B0%9C)
 
 # [달록이 일하는 방법](https://github.com/woowacourse-teams/2022-dallog/wiki/%EB%8B%AC%EB%A1%9D%EC%9D%B4-%EC%9D%BC%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 
