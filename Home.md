@@ -1,5 +1,7 @@
 ![달록](https://user-images.githubusercontent.com/59357153/196019947-ef6988f7-5134-4554-a89f-bf0e086769ea.png)
 
+![image](https://user-images.githubusercontent.com/59357153/196878409-be679844-ed3c-47bd-a842-ed562a07f772.png)
+
 ## 알록달록🌈 팀원 소개
 
 | Backend | Backend | Backend | Backend | Frontend | Frontend |
